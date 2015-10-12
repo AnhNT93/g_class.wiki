@@ -11,7 +11,7 @@
 * 質問を聞いて、答えことができる
 
 ### ページ:
-* Homepage:リンクを表示、IT語彙の授業を説明します
+* Homepage:Lesson page,Forum,Test pageリンクを表示、IT語彙の授業を説明します
 * Lesson page:IT語彙の授業
 * Forum:ITITについてコミュニケーション
 * Test page:自分の知識をテストします
