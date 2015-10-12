@@ -20,10 +20,10 @@
 |reset_password_token|reset_password_token|varchar(256)||||
 |reset_password_sent_at|reset_password_sent_at|date|||
 |remember_created_at|remember_created_at|date||||
-|sign_in_count|sign_in_count|int|||
+|sign_in_count|sign_in_count|int|Not null||
 |current_sign_in_at|current_sign_in_at|date||||
 |last_sign_in_at|last_sign_in_at|date||||
 |current_sign_in_ip|current_sign_in_ip|varchar(15)||||
 |last_sign_in_ip|last_sign_in_ip|varchar(256)||||
-|created_at|created_at|date||||
-|updated_at|updated_at|date||||
+|created_at|created_at|date|Not null|||
+|updated_at|updated_at|date|Not null|||
