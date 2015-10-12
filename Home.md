@@ -31,3 +31,8 @@
 ####UserLog:
 |カラム名|物理名|型|NULL|初期値|インデックス|
 |---|---|----|---|---|---|
+|ID|id|int|Not null|||
+|User_id|User_id|int||||
+|Log_data|Log_data|int||||
+|Created_at|Created_at|Date|Not null|||
+|Updated_at|Updated_at|Date|Not null|||
