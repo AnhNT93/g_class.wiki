@@ -15,3 +15,4 @@
 |カラム名|物理名|型|NULL|初期値|インデックス|
 |---|---|----|---|---|---|
 |ID|id|int|Not null|||
+|Eメール|Email|varchar(256)|Notnull|||
