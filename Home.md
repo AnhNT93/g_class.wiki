@@ -11,6 +11,7 @@
 * 質問を聞いて、答えことができる
 
 ### データベース:
+####User:
 
 |カラム名|物理名|型|NULL|初期値|インデックス|
 |---|---|----|---|---|---|
@@ -27,3 +28,6 @@
 |last_sign_in_ip|last_sign_in_ip|varchar(256)||||
 |created_at|created_at|date|Not null|||
 |updated_at|updated_at|date|Not null|||
+####UserLog:
+|カラム名|物理名|型|NULL|初期値|インデックス|
+|---|---|----|---|---|---|
