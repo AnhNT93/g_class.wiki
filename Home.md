@@ -15,4 +15,15 @@
 |カラム名|物理名|型|NULL|初期値|インデックス|
 |---|---|----|---|---|---|
 |ID|id|int|Not null|||
-|Eメール|Email|varchar(256)|Notnull|||
+|Eメール|Email|varchar(256)|Not null|||
+|encrypted_password|encrypted_password|varchar(256)|Not null|||
+|reset_password_token|reset_password_token|varchar(256)||||
+|reset_password_sent_at|reset_password_sent_at|varchar(256)|||
+|remember_created_at|remember_created_at|varchar(256)||||
+|sign_in_count|sign_in_count|int|||
+|current_sign_in_at|current_sign_in_at|date||||
+|last_sign_in_at|last_sign_in_at|date||||
+|current_sign_in_ip|current_sign_in_ip|varchar(15)||||
+|last_sign_in_ip|last_sign_in_ip|varchar(256)||||
+|created_at|created_at|date||||
+|updated_at|updated_at|date||||
