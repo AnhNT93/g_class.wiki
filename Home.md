@@ -18,8 +18,8 @@
 |Eメール|Email|varchar(256)|Not null|||
 |encrypted_password|encrypted_password|varchar(256)|Not null|||
 |reset_password_token|reset_password_token|varchar(256)||||
-|reset_password_sent_at|reset_password_sent_at|varchar(256)|||
-|remember_created_at|remember_created_at|varchar(256)||||
+|reset_password_sent_at|reset_password_sent_at|date|||
+|remember_created_at|remember_created_at|date||||
 |sign_in_count|sign_in_count|int|||
 |current_sign_in_at|current_sign_in_at|date||||
 |last_sign_in_at|last_sign_in_at|date||||
