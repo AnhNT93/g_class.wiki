@@ -22,4 +22,5 @@
 * Personal Goal Page:目標の内容,締め切りを作って、表示します.それに、目標の内容を確認できます.
 
 
+### [目標画像](https://github.com/TouanAin/g_class/wiki/Goal-Images)
 ### [データベース定義](https://github.com/TouanAin/g_class/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9%E5%AE%9A%E7%BE%A9)
