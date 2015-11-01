@@ -5,6 +5,7 @@
 * 自分の知識を検索する
 * コミュニケーションが便利になる
 * 目標管理
+* フレンド機能
  
 ### 機能:
 * 会員登録
@@ -13,13 +14,14 @@
 * ITをテストする
 * 質問を聞いて、答えことができる
 * 目標管理機能
-
+* フレンド機能
 ### ページ:
 * Homepage:Lesson page,Forum,Test pageリンクを表示、IT語彙の授業を説明します
 * Lesson page:IT語彙の授業
-* Forum:ITITについてコミュニケーション
+* Forum:ITについてコミュニケーション
 * Test page:自分の知識をテストします.
 * Personal Goal Page:目標の内容,締め切りを作って、表示します.それに、目標の内容を確認できます.
+* Friend Page:友人のリストを表示します  
 
 
 ### [目標画像](https://github.com/TouanAin/g_class/wiki/Goal-Images)
