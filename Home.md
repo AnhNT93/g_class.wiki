@@ -15,6 +15,7 @@
 * 質問を聞いて、答えことができる
 * 目標管理機能
 * フレンド機能
+
 ### ページ:
 * Homepage:Lesson page,Forum,Test pageリンクを表示、IT語彙の授業を説明します
 * Lesson page:IT語彙の授業
